@@ -1,0 +1,286 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:35.66,0:01:41.04,Default,,0,0,0,,BAKI-DOU: THE INVINCIBLE SAMURAI
+Dialogue: 0,0:01:45.13,0:01:48.55,Default,,0,0,0,,This is well-made,
+Dialogue: 0,0:01:49.17,0:01:51.05,Default,,0,0,0,,but this won't do.
+Dialogue: 0,0:01:51.88,0:01:55.05,Default,,0,0,0,,What kind of match is this?
+Dialogue: 0,0:01:55.64,0:01:58.06,Default,,0,0,0,,Was this even a match to begin with?
+Dialogue: 0,0:01:58.64,0:02:03.06,Default,,0,0,0,,Utsumi, we had a deal. Can I go home now?
+Dialogue: 0,0:02:04.23,0:02:07.11,Default,,0,0,0,,Are you in a hurry?
+Dialogue: 0,0:02:09.15,0:02:13.07,Default,,0,0,0,,Am I interrupting, Utsumi?
+Dialogue: 0,0:02:13.15,0:02:15.07,Default,,0,0,0,,Shibukawa.
+Dialogue: 0,0:02:15.87,0:02:16.83,Default,,0,0,0,,Hey, sir!
+Dialogue: 0,0:02:16.91,0:02:19.41,Default,,0,0,0,,I've been waiting for you.
+Dialogue: 0,0:02:21.25,0:02:22.33,Default,,0,0,0,,{\i1}Well, well.{\i0}
+Dialogue: 0,0:02:22.41,0:02:24.83,Default,,0,0,0,,{\i1}It's been a while since I've seen this.{\i0}
+Dialogue: 0,0:02:25.88,0:02:29.84,Default,,0,0,0,,{\i1}There's a solid core{\i0}\N{\i1}running straight through him.{\i0}
+Dialogue: 0,0:02:29.92,0:02:34.84,Default,,0,0,0,,Shibukawa, the person over there is
+Dialogue: 0,0:02:35.76,0:02:37.85,Default,,0,0,0,,Musashi Miyamoto.
+Dialogue: 0,0:02:43.93,0:02:46.85,Default,,0,0,0,,{\i1}What will they do? The two legends.{\i0}
+Dialogue: 0,0:02:49.44,0:02:53.86,Default,,0,0,0,,Yes, Musashi, right.
+Dialogue: 0,0:02:55.45,0:02:59.12,Default,,0,0,0,,Wow! That Musashi…
+Dialogue: 0,0:03:02.91,0:03:05.37,Default,,0,0,0,,I'd like to ask you both something.
+Dialogue: 0,0:03:05.46,0:03:09.51,Default,,0,0,0,,His presence is\Nno longer limited to Japan.
+Dialogue: 0,0:03:09.59,0:03:11.38,Default,,0,0,0,,It extends to human history.
+Dialogue: 0,0:03:11.46,0:03:16.88,Default,,0,0,0,,Musashi Miyamoto went down in history\Nas an unmatched warrior.
+Dialogue: 0,0:03:17.51,0:03:21.68,Default,,0,0,0,,On the other hand, the master of masters\Nwho lives in the present,
+Dialogue: 0,0:03:21.76,0:03:24.39,Default,,0,0,0,,Goki Shibukawa, who's still in his prime.
+Dialogue: 0,0:03:24.98,0:03:28.15,Default,,0,0,0,,Which one is stronger, I wonder?
+Dialogue: 0,0:03:28.98,0:03:32.90,Default,,0,0,0,,No, no. Absolutely not.
+Dialogue: 0,0:03:32.98,0:03:35.94,Default,,0,0,0,,What on earth are you saying?
+Dialogue: 0,0:03:36.03,0:03:38.62,Default,,0,0,0,,Think clearly, Utsumi.
+Dialogue: 0,0:03:39.49,0:03:42.33,Default,,0,0,0,,The name Musashi Miyamoto.
+Dialogue: 0,0:03:42.41,0:03:48.46,Default,,0,0,0,,To those of us who live for martial arts,\Nyou know what that means.
+Dialogue: 0,0:03:48.54,0:03:51.42,Default,,0,0,0,,He's not merely in the realm of the gods.\NHe is one.
+Dialogue: 0,0:03:51.50,0:03:54.75,Default,,0,0,0,,Which one is stronger? That's ridiculous.
+Dialogue: 0,0:03:55.26,0:03:59.68,Default,,0,0,0,,Just being able to meet you like this\Nis the greatest honor.
+Dialogue: 0,0:03:59.76,0:04:02.93,Default,,0,0,0,,Could we please have a handshake?
+Dialogue: 0,0:04:04.01,0:04:05.43,Default,,0,0,0,,A handshake?
+Dialogue: 0,0:04:05.52,0:04:08.44,Default,,0,0,0,,It's like a Western-style greeting.
+Dialogue: 0,0:04:15.65,0:04:18.07,Default,,0,0,0,,Um…
+Dialogue: 0,0:04:18.15,0:04:19.11,Default,,0,0,0,,I can't…
+Dialogue: 0,0:04:20.45,0:04:22.16,Default,,0,0,0,,let go of your hand.
+Dialogue: 0,0:04:22.24,0:04:23.32,Default,,0,0,0,,What?
+Dialogue: 0,0:04:24.91,0:04:26.83,Default,,0,0,0,,{\i1}It's a technique.{\i0}
+Dialogue: 0,0:04:26.91,0:04:30.83,Default,,0,0,0,,Is this a spell? I can't let go\Nof my hand, even when I try to.
+Dialogue: 0,0:04:30.92,0:04:33.97,Default,,0,0,0,,You're already in my grasp,
+Dialogue: 0,0:04:34.04,0:04:35.08,Default,,0,0,0,,Mr. God.
+Dialogue: 0,0:04:42.30,0:04:43.72,Default,,0,0,0,,{\i1}So heavy…{\i0}
+Dialogue: 0,0:04:46.06,0:04:46.98,Default,,0,0,0,,{\i1}It's {\i0}aiki{\i1}!{\i0}
+Dialogue: 0,0:04:49.77,0:04:51.98,Default,,0,0,0,,Miyamoto.
+Dialogue: 0,0:04:52.06,0:04:54.60,Default,,0,0,0,,I know what happened.
+Dialogue: 0,0:04:54.69,0:04:57.99,Default,,0,0,0,,I know it was a match,\Nbut I can't accept this.
+Dialogue: 0,0:04:59.57,0:05:02.24,Default,,0,0,0,,Sea King Retsu was my pal.
+Dialogue: 0,0:05:12.00,0:05:13.88,Default,,0,0,0,,Serves you right.
+Dialogue: 0,0:05:13.96,0:05:15.50,Default,,0,0,0,,Shibukawa!
+Dialogue: 0,0:05:15.59,0:05:17.93,Default,,0,0,0,,{\i1}What incredible luck!{\i0}
+Dialogue: 0,0:05:18.01,0:05:20.51,Default,,0,0,0,,{\i1}I got to witness {\i0}aiki {\i1}in actual combat!{\i0}
+Dialogue: 0,0:05:29.60,0:05:31.77,Default,,0,0,0,,I have no intention of apologizing.
+Dialogue: 0,0:05:33.35,0:05:36.73,Default,,0,0,0,,It may sound nice\Nif I say I'm avenging my pal,
+Dialogue: 0,0:05:36.82,0:05:43.16,Default,,0,0,0,,but even Sea King Retsu himself wouldn't\Nwant this kind of ridiculous revenge.
+Dialogue: 0,0:05:45.03,0:05:48.53,Default,,0,0,0,,I did it out of my own feelings.
+Dialogue: 0,0:05:49.12,0:05:53.75,Default,,0,0,0,,I carried out the revenge\Ndue to my dislike for Musashi Miyamoto.
+Dialogue: 0,0:05:54.63,0:05:58.55,Default,,0,0,0,,In short, I was just venting.
+Dialogue: 0,0:06:01.13,0:06:05.18,Default,,0,0,0,,Putting that aside,\Nthat's an amazing technique.
+Dialogue: 0,0:06:05.26,0:06:07.05,Default,,0,0,0,,I couldn't let go of your hand.
+Dialogue: 0,0:06:07.64,0:06:13.06,Default,,0,0,0,,We were gripping hands equally,\Nbut I was manipulated one-sidedly.
+Dialogue: 0,0:06:13.81,0:06:19.57,Default,,0,0,0,,{\i1}On top of that, you even used{\i0}\N{\i1}the hand you grabbed to put weight on me.{\i0}
+Dialogue: 0,0:06:19.65,0:06:22.82,Default,,0,0,0,,{\i1}As if you placed a giant rock on me.{\i0}
+Dialogue: 0,0:06:22.90,0:06:25.15,Default,,0,0,0,,This is a technique I don't know.
+Dialogue: 0,0:06:25.91,0:06:30.33,Default,,0,0,0,,{\i1}That's true.{\i0}\NAiki {\i1}didn't exist in the Sengoku era.{\i0}
+Dialogue: 0,0:06:30.41,0:06:35.71,Default,,0,0,0,,{\an8}When you lose your sword or spear\Nin battle, you grapple.
+Dialogue: 0,0:06:35.79,0:06:38.84,Default,,0,0,0,,{\an8}This technique was born\Nto control weapons while unarmed.
+Dialogue: 0,0:06:39.67,0:06:40.84,Default,,0,0,0,,That's {\i1}torite{\i0}.
+Dialogue: 0,0:06:40.92,0:06:44.84,Default,,0,0,0,,It's a story\Nfrom the distant future for you,
+Dialogue: 0,0:06:44.93,0:06:50.35,Default,,0,0,0,,but this country issued the Haito Edict,\Nseparating the people from their swords.
+Dialogue: 0,0:06:50.93,0:06:57.40,Default,,0,0,0,,As a result, the bare-handed\Ngrappling techniques lived on as jujitsu.
+Dialogue: 0,0:06:57.48,0:06:59.07,Default,,0,0,0,,Jujitsu?
+Dialogue: 0,0:06:59.15,0:07:03.36,Default,,0,0,0,,In the sixth year of Ansei,\Na genius appeared.
+Dialogue: 0,0:07:03.44,0:07:06.11,Default,,0,0,0,,{\i1}It was Sokaku Takeda.{\i0}
+Dialogue: 0,0:07:06.70,0:07:11.41,Default,,0,0,0,,{\i1}At the age of 15, he was caught{\i0}\N{\i1}in a ruffian's fight in Inawashiro,{\i0}
+Dialogue: 0,0:07:11.49,0:07:12.87,Default,,0,0,0,,{\i1}but he cut them down.{\i0}
+Dialogue: 0,0:07:13.54,0:07:16.38,Default,,0,0,0,,{\i1}He left behind countless stories of valor.{\i0}
+Dialogue: 0,0:07:16.46,0:07:20.63,Default,,0,0,0,,But Sokaku was a genius.\NIt didn't end with just that.
+Dialogue: 0,0:07:20.71,0:07:23.71,Default,,0,0,0,,This story is long.
+Dialogue: 0,0:07:24.21,0:07:27.09,Default,,0,0,0,,He was only around 150 centimeters tall,
+Dialogue: 0,0:07:27.18,0:07:31.64,Default,,0,0,0,,yet a technique one might call\Nrevolutionary came from this disadvantage.
+Dialogue: 0,0:07:32.22,0:07:34.64,Default,,0,0,0,,{\i1}The attack of a hostile opponent.{\i0}
+Dialogue: 0,0:07:35.48,0:07:39.19,Default,,0,0,0,,{\i1}A secret technique that neutralizes{\i0}\N{\i1}an enemy the moment they touch him.{\i0}
+Dialogue: 0,0:07:39.27,0:07:40.90,Default,,0,0,0,,{\i1}He created {\i0}aiki{\i1}.{\i0}
+Dialogue: 0,0:07:41.90,0:07:43.40,Default,,0,0,0,,{\i1}Aiki.{\i0}
+Dialogue: 0,0:07:43.48,0:07:47.28,Default,,0,0,0,,After Sokaku Takeda,\Na few talents were born,
+Dialogue: 0,0:07:47.36,0:07:52.78,Default,,0,0,0,,but finally, another super-genius\Nappeared who surpassed even Sokaku.
+Dialogue: 0,0:07:55.00,0:07:57.92,Default,,0,0,0,,Me, Goki Shibukawa.
+Dialogue: 0,0:07:58.00,0:07:59.92,Default,,0,0,0,,{\i1}Oh, he said his name!{\i0}
+Dialogue: 0,0:08:00.00,0:08:01.42,Default,,0,0,0,,{\i1}It's starting!{\i0}
+Dialogue: 0,0:08:03.92,0:08:06.92,Default,,0,0,0,,Shibukawa, what do you see?
+Dialogue: 0,0:08:08.55,0:08:13.60,Default,,0,0,0,,{\an8}Since this morning,\NI've been seeing a flower field.
+Dialogue: 0,0:08:14.47,0:08:15.89,Default,,0,0,0,,Me too.
+Dialogue: 0,0:08:18.52,0:08:21.65,Default,,0,0,0,,{\an8}The best self-defense?
+Dialogue: 0,0:08:22.61,0:08:28.70,Default,,0,0,0,,{\an8}Well, there's no self-defense\Nbetter than our Chinese martial art.
+Dialogue: 0,0:08:29.40,0:08:31.78,Default,,0,0,0,,I'd love to say that if I could,
+Dialogue: 0,0:08:31.87,0:08:37.21,Default,,0,0,0,,but when you're over 150 years old,\Nit's hard to be so biased.
+Dialogue: 0,0:08:38.29,0:08:40.21,Default,,0,0,0,,There are stages.
+Dialogue: 0,0:08:40.29,0:08:45.21,Default,,0,0,0,,{\i1}You take down opponents with brilliant{\i0}\N{\i1}technique without breaking a sweat.{\i0}
+Dialogue: 0,0:08:49.51,0:08:54.22,Default,,0,0,0,,That stage is only halfway there.\NIt's nowhere near complete.
+Dialogue: 0,0:08:56.31,0:09:00.73,Default,,0,0,0,,When self-defense is perfected,\Nyou can't use techniques.
+Dialogue: 0,0:09:01.35,0:09:05.23,Default,,0,0,0,,Even if you want to use them,\Nyou aren't able to get near to any danger.
+Dialogue: 0,0:09:05.32,0:09:08.74,Default,,0,0,0,,{\i1}Is it crimson flames{\i0}\N{\i1}that stand in the way,{\i0}
+Dialogue: 0,0:09:09.40,0:09:11.24,Default,,0,0,0,,{\i1}or a raging torrent,{\i0}
+Dialogue: 0,0:09:11.86,0:09:13.74,Default,,0,0,0,,{\i1}or a mountain of swords?{\i0}
+Dialogue: 0,0:09:14.32,0:09:19.37,Default,,0,0,0,,It blocks your way,\Nand you can't even approach it.
+Dialogue: 0,0:09:19.45,0:09:22.25,Default,,0,0,0,,What? Oh, these?
+Dialogue: 0,0:09:22.33,0:09:24.00,Default,,0,0,0,,Prayer beads.
+Dialogue: 0,0:09:24.08,0:09:28.25,Default,,0,0,0,,My dear disciple went to the other side.
+Dialogue: 0,0:09:29.26,0:09:32.05,Default,,0,0,0,,{\i1}A peaceful day begins.{\i0}
+Dialogue: 0,0:09:32.13,0:09:34.76,Default,,0,0,0,,{\i1}A residential area{\i0}\N{\i1}no different from yesterday.{\i0}
+Dialogue: 0,0:09:35.35,0:09:37.77,Default,,0,0,0,,{\i1}The only thing that has changed{\i0}
+Dialogue: 0,0:09:38.35,0:09:42.44,Default,,0,0,0,,{\i1}is that the road was boiling lava.{\i0}
+Dialogue: 0,0:09:44.86,0:09:47.78,Default,,0,0,0,,{\i1}It's always like that on dangerous days.{\i0}
+Dialogue: 0,0:09:47.86,0:09:50.90,Default,,0,0,0,,{\i1}It tells me not to go.{\i0}
+Dialogue: 0,0:09:53.36,0:09:55.99,Default,,0,0,0,,{\i1}But there's a problem.{\i0}
+Dialogue: 0,0:09:57.37,0:10:03.29,Default,,0,0,0,,{\i1}I'm kind of into that dangerous stuff.{\i0}
+Dialogue: 0,0:10:05.38,0:10:06.72,Default,,0,0,0,,Utsumi.
+Dialogue: 0,0:10:07.88,0:10:11.80,Default,,0,0,0,,Does this mean it's already started?
+Dialogue: 0,0:10:20.27,0:10:22.31,Default,,0,0,0,,I knew it was coming.
+Dialogue: 0,0:10:22.89,0:10:25.06,Default,,0,0,0,,Surprise attacks are your specialty.
+Dialogue: 0,0:10:25.65,0:10:27.57,Default,,0,0,0,,You're a legendary rule-breaker.
+Dialogue: 0,0:10:27.65,0:10:31.07,Default,,0,0,0,,{\an8}Out of those samurai period dramas,
+Dialogue: 0,0:10:31.69,0:10:35.65,Default,,0,0,0,,that's where Miyamoto Musashi came from.
+Dialogue: 0,0:10:41.83,0:10:43.83,Default,,0,0,0,,{\i1}Mommy!{\i0}
+Dialogue: 0,0:10:46.29,0:10:49.84,Default,,0,0,0,,{\i1}I knew he'd be carrying them.{\i0}\N{\i1}The long one and the short one.{\i0}
+Dialogue: 0,0:10:51.09,0:10:52.59,Default,,0,0,0,,{\i1}Well, of course.{\i0}
+Dialogue: 0,0:10:53.17,0:10:55.09,Default,,0,0,0,,{\i1}He's a samurai.{\i0}
+Dialogue: 0,0:11:07.69,0:11:11.61,Default,,0,0,0,,You got me!
+Dialogue: 0,0:11:23.16,0:11:25.12,Default,,0,0,0,,Hey, master?
+Dialogue: 0,0:11:28.21,0:11:31.13,Default,,0,0,0,,Wow, as expected.
+Dialogue: 0,0:11:31.71,0:11:33.88,Default,,0,0,0,,As expected.
+Dialogue: 0,0:11:34.51,0:11:36.89,Default,,0,0,0,,You are a true swordsman.
+Dialogue: 0,0:11:38.47,0:11:41.14,Default,,0,0,0,,You cut me without even showing the draw.
+Dialogue: 0,0:11:43.14,0:11:45.39,Default,,0,0,0,,That's not it.
+Dialogue: 0,0:11:45.48,0:11:48.73,Default,,0,0,0,,You didn't even show me\Na sign of stepping in.
+Dialogue: 0,0:11:48.81,0:11:51.15,Default,,0,0,0,,Before I knew it, you cut me.
+Dialogue: 0,0:11:51.23,0:11:55.15,Default,,0,0,0,,{\i1}You closed in on me{\i0}\N{\i1}before I even took my first step.{\i0}
+Dialogue: 0,0:11:55.90,0:11:57.78,Default,,0,0,0,,I couldn't even touch you.
+Dialogue: 0,0:11:58.28,0:12:00.66,Default,,0,0,0,,No {\i1}aiki{\i0}, no anything.
+Dialogue: 0,0:12:05.20,0:12:06.66,Default,,0,0,0,,I completely lost.
+Dialogue: 0,0:12:12.34,0:12:14.43,Default,,0,0,0,,Whoa…
+Dialogue: 0,0:12:14.50,0:12:16.67,Default,,0,0,0,,{\i1}As expected.{\i0}
+Dialogue: 0,0:12:17.34,0:12:21.68,Default,,0,0,0,,{\i1}This is what a master swordsman{\i0}\N{\i1}is supposed to be like.{\i0}
+Dialogue: 0,0:12:25.72,0:12:28.10,Default,,0,0,0,,It must've been that old guy Tokugawa.
+Dialogue: 0,0:12:28.98,0:12:31.11,Default,,0,0,0,,He ratted out my location.
+Dialogue: 0,0:12:32.44,0:12:36.11,Default,,0,0,0,,I don't really want to say this, Motobe,
+Dialogue: 0,0:12:36.69,0:12:39.11,Default,,0,0,0,,but I was planning to visit you.
+Dialogue: 0,0:12:40.70,0:12:43.87,Default,,0,0,0,,You were planning to visit me?
+Dialogue: 0,0:12:43.95,0:12:47.33,Default,,0,0,0,,{\an8}Haven't you been getting\Nmore visitors lately?
+Dialogue: 0,0:12:47.83,0:12:50.88,Default,,0,0,0,,{\an8}You're the one who knows him the best.
+Dialogue: 0,0:12:53.29,0:12:56.88,Default,,0,0,0,,This is Hardy Noces d'Or, a cognac.
+Dialogue: 0,0:12:57.71,0:12:58.88,Default,,0,0,0,,Drink up.
+Dialogue: 0,0:13:22.24,0:13:24.16,Default,,0,0,0,,These grapes are good.
+Dialogue: 0,0:13:25.08,0:13:26.67,Default,,0,0,0,,The barrel is good too.
+Dialogue: 0,0:13:32.92,0:13:35.17,Default,,0,0,0,,This is cheap candy.
+Dialogue: 0,0:13:35.79,0:13:37.17,Default,,0,0,0,,It goes well with this.
+Dialogue: 0,0:13:43.22,0:13:46.72,Default,,0,0,0,,Yujiro Hanma puts candy in his mouth.
+Dialogue: 0,0:13:46.81,0:13:50.19,Default,,0,0,0,,I just witnessed\Na priceless piece of footage.
+Dialogue: 0,0:13:52.52,0:13:53.94,Default,,0,0,0,,I'm in high spirits.
+Dialogue: 0,0:13:55.52,0:13:59.19,Default,,0,0,0,,{\an8}Musashi Miyamoto is an absolute brand.
+Dialogue: 0,0:14:00.28,0:14:02.20,Default,,0,0,0,,I want to meet him.
+Dialogue: 0,0:14:05.78,0:14:08.95,Default,,0,0,0,,{\an8}I'm telling you this\Nfor your own good. Don't do it.
+Dialogue: 0,0:14:17.54,0:14:18.96,Default,,0,0,0,,Why not?
+Dialogue: 0,0:14:23.30,0:14:26.22,Default,,0,0,0,,He's not someone you can handle.
+Dialogue: 0,0:14:41.19,0:14:46.61,Default,,0,0,0,,The heat isn't too bad this summer.\NIt's not strong enough to drive you crazy.
+Dialogue: 0,0:14:47.78,0:14:52.87,Default,,0,0,0,,Izo Motobe, who can handle him?
+Dialogue: 0,0:14:53.83,0:14:57.88,Default,,0,0,0,,Yujiro Hanma, you can relax.
+Dialogue: 0,0:14:57.96,0:15:01.38,Default,,0,0,0,,I will protect you.
+Dialogue: 0,0:15:03.72,0:15:06.14,Default,,0,0,0,,I'll kill you!
+Dialogue: 0,0:15:31.12,0:15:34.21,Default,,0,0,0,,{\i1}His thoughts were in conflict.{\i0}
+Dialogue: 0,0:15:35.00,0:15:36.84,Default,,0,0,0,,{\i1}You can relax.{\i0}
+Dialogue: 0,0:15:36.92,0:15:39.42,Default,,0,0,0,,{\i1}I will protect you.{\i0}
+Dialogue: 0,0:15:40.34,0:15:42.43,Default,,0,0,0,,{\i1}He's never been protected.{\i0}
+Dialogue: 0,0:15:43.00,0:15:49.42,Default,,0,0,0,,{\i1}From the moment he was born until now,{\i0}\N{\i1}he's never let anyone protect him.{\i0}
+Dialogue: 0,0:15:51.68,0:15:55.52,Default,,0,0,0,,{\i1}He ordered his own birth.{\i0}
+Dialogue: 0,0:15:56.02,0:16:00.02,Default,,0,0,0,,{\i1}He even ordered his mother{\i0}\N{\i1}to breastfeed him.{\i0}
+Dialogue: 0,0:16:00.52,0:16:04.02,Default,,0,0,0,,{\i1}Being protected{\i0}\N{\i1}feels totally unnatural to him.{\i0}
+Dialogue: 0,0:16:04.53,0:16:07.53,Default,,0,0,0,,{\i1}He has no immunity to being protected.{\i0}
+Dialogue: 0,0:16:09.99,0:16:11.20,Default,,0,0,0,,{\i1}He was furious.{\i0}
+Dialogue: 0,0:16:12.53,0:16:14.20,Default,,0,0,0,,- An earthquake?\N- What was that?
+Dialogue: 0,0:16:33.72,0:16:35.72,Default,,0,0,0,,{\i1}I did pretty well.{\i0}
+Dialogue: 0,0:16:36.35,0:16:41.98,Default,,0,0,0,,{\i1}I pushed my will{\i0}\N{\i1}through the enraged Ogre himself.{\i0}
+Dialogue: 0,0:16:42.06,0:16:44.56,Default,,0,0,0,,{\i1}I will protect Yujiro Hanma{\i0}
+Dialogue: 0,0:16:45.07,0:16:46.74,Default,,0,0,0,,{\i1}and Baki Hanma{\i0}
+Dialogue: 0,0:16:46.82,0:16:48.74,Default,,0,0,0,,{\i1}and Shibukawa{\i0}
+Dialogue: 0,0:16:48.82,0:16:50.24,Default,,0,0,0,,{\i1}and Jack{\i0}
+Dialogue: 0,0:16:50.32,0:16:51.99,Default,,0,0,0,,{\i1}and Katsumi Orochi.{\i0}
+Dialogue: 0,0:16:52.07,0:16:56.49,Default,,0,0,0,,{\i1}There's something{\i0}\N{\i1}that modern fighters can never see.{\i0}
+Dialogue: 0,0:16:56.58,0:16:59.00,Default,,0,0,0,,{\i1}Only I, Izo Motobe, can see these things.{\i0}
+Dialogue: 0,0:16:59.83,0:17:02.58,Default,,0,0,0,,I've lived through ancient martial arts.
+Dialogue: 0,0:17:02.67,0:17:05.42,Default,,0,0,0,,The one who can see stands at the front.
+Dialogue: 0,0:17:05.50,0:17:08.59,Default,,0,0,0,,It's an obvious duty.
+Dialogue: 0,0:17:15.10,0:17:18.02,Default,,0,0,0,,Well, now. Looks like the season changed.
+Dialogue: 0,0:17:19.60,0:17:21.77,Default,,0,0,0,,{\an8}Stop moving so violently.
+Dialogue: 0,0:17:27.61,0:17:29.28,Default,,0,0,0,,Hanma.
+Dialogue: 0,0:17:35.37,0:17:41.29,Default,,0,0,0,,Someone in charge of security\Nshouldn't be taken from behind so easily.
+Dialogue: 0,0:17:41.37,0:17:44.42,Default,,0,0,0,,{\i1}This is the first time he's spoken to me.{\i0}
+Dialogue: 0,0:17:44.50,0:17:46.79,Default,,0,0,0,,I'm terribly ashamed.
+Dialogue: 0,0:17:46.88,0:17:51.09,Default,,0,0,0,,Why sneak in?\NYou could've walked in through the front--
+Dialogue: 0,0:17:51.17,0:17:52.76,Default,,0,0,0,,That's not my style.
+Dialogue: 0,0:17:54.14,0:17:55.81,Default,,0,0,0,,First of all,
+Dialogue: 0,0:17:55.89,0:17:58.85,Default,,0,0,0,,I didn't come here to drink tea.
+Dialogue: 0,0:17:58.93,0:18:00.06,Default,,0,0,0,,Um…
+Dialogue: 0,0:18:02.64,0:18:05.06,Default,,0,0,0,,You have a guest, right?
+Dialogue: 0,0:18:08.61,0:18:11.61,Default,,0,0,0,,Is something wrong, Musashi?
+Dialogue: 0,0:18:11.69,0:18:13.19,Default,,0,0,0,,This is amazing.
+Dialogue: 0,0:18:14.66,0:18:18.04,Default,,0,0,0,,Who did you summon?
+Dialogue: 0,0:18:18.12,0:18:19.37,Default,,0,0,0,,What?
+Dialogue: 0,0:18:19.45,0:18:22.29,Default,,0,0,0,,Come in, good sir.
+Dialogue: 0,0:18:26.92,0:18:29.84,Default,,0,0,0,,Yujiro!
+Dialogue: 0,0:18:29.92,0:18:31.67,Default,,0,0,0,,Do you know him?
+Dialogue: 0,0:18:34.55,0:18:36.34,Default,,0,0,0,,Well, it doesn't matter anymore.
+Dialogue: 0,0:18:37.18,0:18:38.56,Default,,0,0,0,,I thank you.
+Dialogue: 0,0:18:40.31,0:18:41.98,Default,,0,0,0,,Yujiro…
+Dialogue: 0,0:18:42.81,0:18:46.31,Default,,0,0,0,,Tokugawa, another cup, please.
+Dialogue: 0,0:18:46.81,0:18:48.73,Default,,0,0,0,,TOUGH
+Dialogue: 0,0:19:03.58,0:19:06.00,Default,,0,0,0,,TOKUGAWA
+Dialogue: 0,0:19:14.88,0:19:16.26,Default,,0,0,0,,My goodness…
+Dialogue: 0,0:19:16.34,0:19:18.93,Default,,0,0,0,,{\i1}It reaches the heavens.{\i0}
+Dialogue: 0,0:19:19.01,0:19:21.01,Default,,0,0,0,,My goodness!
+Dialogue: 0,0:19:22.06,0:19:23.60,Default,,0,0,0,,So, good sir.
+Dialogue: 0,0:19:24.60,0:19:26.52,Default,,0,0,0,,What do you see in me?
+Dialogue: 0,0:19:27.10,0:19:30.02,Default,,0,0,0,,Are you asking me what I see in you?
+Dialogue: 0,0:19:30.11,0:19:32.53,Default,,0,0,0,,I'd love to hear it. Please.
+Dialogue: 0,0:19:33.03,0:19:35.16,Default,,0,0,0,,What a foolish question.
+Dialogue: 0,0:19:37.28,0:19:42.29,Default,,0,0,0,,{\an8}The real Musashi Miyamoto, the legendary\Nswordsman, is right in front of me.
+Dialogue: 0,0:19:43.45,0:19:48.29,Default,,0,0,0,,Musashi Miyamoto, who will react\Nif I jump at him, is right here.
+Dialogue: 0,0:19:48.88,0:19:50.30,Default,,0,0,0,,Do you get it?
+Dialogue: 0,0:19:50.38,0:19:52.88,Default,,0,0,0,,My dream has come true.
+Dialogue: 0,0:19:53.38,0:19:58.55,Default,,0,0,0,,Even if mountains of gold surrounded me,\NI'd only see you.
+Dialogue: 0,0:19:59.39,0:20:03.56,Default,,0,0,0,,As expected of you!\NWell said, Yujiro Hanma!
+Dialogue: 0,0:20:04.64,0:20:08.56,Default,,0,0,0,,So, what do you see in me?
+Dialogue: 0,0:20:10.15,0:20:13.07,Default,,0,0,0,,Surely not gold, right?
+Dialogue: 0,0:20:24.16,0:20:26.58,Default,,0,0,0,,Is gold not good?
+Dialogue: 0,0:20:29.17,0:20:32.84,Default,,0,0,0,,So the fight isn't the goal.\NIt's the means.
+Dialogue: 0,0:20:34.42,0:20:37.84,Default,,0,0,0,,{\i1}How will you respond, Musashi Miyamoto?{\i0}
+Dialogue: 0,0:20:38.93,0:20:40.85,Default,,0,0,0,,The purity is low.
+Dialogue: 0,0:20:42.93,0:20:45.35,Default,,0,0,0,,Is purity necessary?
+Dialogue: 0,0:20:46.93,0:20:48.10,Default,,0,0,0,,I cut,
+Dialogue: 0,0:20:48.18,0:20:49.68,Default,,0,0,0,,{\i1}and cut,{\i0}
+Dialogue: 0,0:20:49.77,0:20:50.60,Default,,0,0,0,,{\i1}and cut.{\i0}
+Dialogue: 0,0:20:51.19,0:20:53.61,Default,,0,0,0,,{\i1}I've fought more than 60 times.{\i0}
+Dialogue: 0,0:20:53.69,0:20:58.70,Default,,0,0,0,,If you include trivial skirmishes,\Nit'd be no less than 100.
+Dialogue: 0,0:20:59.20,0:21:01.20,Default,,0,0,0,,I've cut plenty.
+Dialogue: 0,0:21:01.70,0:21:03.12,Default,,0,0,0,,I know.
+Dialogue: 0,0:21:03.70,0:21:07.20,Default,,0,0,0,,The more I cut, the more my name spread.
+Dialogue: 0,0:21:08.20,0:21:09.12,Default,,0,0,0,,{\i1}To Kyoto,{\i0}
+Dialogue: 0,0:21:09.21,0:21:10.63,Default,,0,0,0,,{\i1}Nara,{\i0}
+Dialogue: 0,0:21:10.71,0:21:12.13,Default,,0,0,0,,{\i1}Edo.{\i0}
+Dialogue: 0,0:21:12.83,0:21:17.13,Default,,0,0,0,,{\i1}As my name spread, the feudal lords{\i0}\N{\i1}of the provinces wouldn't leave me be.{\i0}
+Dialogue: 0,0:21:17.21,0:21:20.17,Default,,0,0,0,,Everyone wanted me.
+Dialogue: 0,0:21:22.51,0:21:23.97,Default,,0,0,0,,{\i1}Sounds like…{\i0}
+Dialogue: 0,0:21:24.47,0:21:30.64,Default,,0,0,0,,{\i1}As I overwhelmed famous swordsmen,{\i0}\N{\i1}the conditions for hiring me kept rising.{\i0}
+Dialogue: 0,0:21:31.35,0:21:34.65,Default,,0,0,0,,{\i1}Men and women of all ages praised me.{\i0}
+Dialogue: 0,0:21:35.23,0:21:38.15,Default,,0,0,0,,{\i1}The crowds were so dense,{\i0}\N{\i1}I couldn't even walk.{\i0}
+Dialogue: 0,0:21:38.94,0:21:40.40,Default,,0,0,0,,{\i1}This man…{\i0}
+Dialogue: 0,0:21:41.99,0:21:44.41,Default,,0,0,0,,{\i1}Beautiful women,{\i0}
+Dialogue: 0,0:21:44.49,0:21:47.16,Default,,0,0,0,,{\i1}dazzling gold,{\i0}
+Dialogue: 0,0:21:47.79,0:21:49.92,Default,,0,0,0,,{\i1}extravagant feasts,{\i0}
+Dialogue: 0,0:21:50.00,0:21:51.92,Default,,0,0,0,,{\i1}and sake.{\i0}
+Dialogue: 0,0:21:52.75,0:21:53.92,Default,,0,0,0,,Good grief.
+Dialogue: 0,0:21:55.50,0:21:58.17,Default,,0,0,0,,This is exactly what I want!
+Dialogue: 0,0:21:58.25,0:22:00.09,Default,,0,0,0,,I want to rise to the top!
+Dialogue: 0,0:22:00.17,0:22:01.92,Default,,0,0,0,,I want to be celebrated!
+Dialogue: 0,0:22:02.01,0:22:05.93,Default,,0,0,0,,I want to be praised!
+Dialogue: 0,0:22:08.26,0:22:11.68,Default,,0,0,0,,I want to be someone\Nwho can never run away or hide!
+Dialogue: 0,0:22:11.77,0:22:13.19,Default,,0,0,0,,Hey…
+Dialogue: 0,0:23:46.86,0:23:51.20,Default,,0,0,0,,{\an8}Subtitle translation by: Wataru Uno

@@ -1,0 +1,19 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:09:56.87,0:10:03.29,Default,,0,0,0,,KENDO DOJO
+Dialogue: 0,0:16:16.79,0:16:18.21,Default,,0,0,0,,BAAHAR JAANE KA RAASTA
+Dialogue: 0,0:18:46.81,0:18:48.81,Default,,0,0,0,,TAAKATVAR
+Dialogue: 0,0:19:03.58,0:19:06.00,Default,,0,0,0,,TOKUGAWA
+Dialogue: 0,0:21:28.27,0:21:30.27,Default,,0,0,0,,{\an8}1,000 RYO KA BOX
